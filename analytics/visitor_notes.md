@@ -2,6 +2,10 @@
 
 Running notes on site traffic from GoatCounter. Add a dated section each time stats are pulled or a spike is explained. Data and chart: `visitors_daily.csv` and `visitors_over_time.png` (rebuild with `python3 pull_visitors.py && Rscript plot_visitors.R`).
 
+## 2026-11-19
+
+The "Archived Analyses" link (`download/WebbSilenceSolidarityArchived.pdf`) had 2 clicks from 31 July to 19 November, on 10 September and 26 October. Over the same period the homepage (`/`) had 1,178 visitors, the main Silence to Solidarity PDF 86 downloads, the JPE version 36 and the CV 218.
+
 ## 2026-11-06
 
 Tracking began on 31 July 2026. From then to 6 November there were 1,644 visitors and 558 tracked link clicks.
