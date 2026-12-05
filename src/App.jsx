@@ -331,6 +331,12 @@ function App() {
             <span className="project-item__desc"> &mdash; an app and a skill for building and presenting actually-good slides with LLMs</span>
           </li>
           <li className="project-item">
+            <a href="https://github.com/dmbwebb/marker" target="_blank" rel="noopener noreferrer" className="project-item__name">
+              Marker
+            </a>
+            <span className="project-item__desc"> &mdash; a lightweight Markdown reader and writer for Mac</span>
+          </li>
+          <li className="project-item">
             <a href="https://github.com/dmbwebb/surveycto-questionnaire" target="_blank" rel="noopener noreferrer" className="project-item__name">
               surveycto-questionnaire
             </a>
