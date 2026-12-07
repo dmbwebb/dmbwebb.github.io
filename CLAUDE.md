@@ -37,7 +37,7 @@ Always test extensively before committing:
 ## Structure
 
 - `src/App.jsx` — All content and components (single-page site)
-- `src/App.css` — All component styles
+- `src/App.css` — All component styles. Abstract/More panels expand and collapse via `.paper__panel` (`grid-template-rows` 0fr→1fr). Their content stays mounted and is made `inert` + `aria-hidden` when closed; rendering it conditionally (`{open && …}`) makes the collapse snap instead of animate.
 - `src/index.css` — Global reset, CSS variables, fonts
 - `public/papers/` — Locally hosted PDFs
 - `public/assets/` — Headshot, favicon
