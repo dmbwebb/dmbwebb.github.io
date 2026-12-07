@@ -334,7 +334,7 @@ function App() {
             <a href="https://open.substack.com/pub/duncanwebb/p/how-the-world-became-more-accepting?r=bc4om&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer" className="project-item__name">
               History of gay rights
             </a>
-            <span className="project-item__desc"> &mdash; a blog post outlining how the world became more accepting of homosexuality</span>
+            <span className="project-item__desc"> &mdash; how the world became more accepting of homosexuality</span>
           </li>
         </ul>
       </section>
