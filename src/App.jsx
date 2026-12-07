@@ -380,7 +380,7 @@ function App() {
             <a href="https://dmbwebb.github.io/zenbot_v2/" target="_blank" rel="noopener noreferrer" className="project-item__name">
               ZenBot
             </a>
-            <span className="project-item__desc"> &mdash; a simple web app that generates customised guided meditations of any length</span>
+            <span className="project-item__desc"> &mdash; an iPhone app that generates customised guided meditations of any length</span>
           </li>
         </ul>
       </section>
