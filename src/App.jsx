@@ -374,13 +374,7 @@ function App() {
             <a href="https://github.com/dmbwebb/qval" target="_blank" rel="noopener noreferrer" className="project-item__name">
               qval
             </a>
-            <span className="project-item__desc">
-              {' '}(FDR-adjusted p-values for multiple hypothesis testing, in the style of{' '}
-              <a href="https://www.tandfonline.com/doi/abs/10.1198/016214508000000841" target="_blank" rel="noopener noreferrer" className="project-item__ref">
-                Anderson 2008
-              </a>
-              )
-            </span>
+            <span className="project-item__desc"> (FDR-adjusted p-values for multiple hypothesis testing)</span>
           </li>
           <li className="project-item">
             <a href="https://dmbwebb.github.io/zenbot_v2/" target="_blank" rel="noopener noreferrer" className="project-item__name">
