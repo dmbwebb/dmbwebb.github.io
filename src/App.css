@@ -344,6 +344,10 @@
   color: var(--text-secondary);
 }
 
+.project-item__label {
+  font-weight: 600;
+}
+
 .project-item__ref {
   color: var(--text-muted);
 }

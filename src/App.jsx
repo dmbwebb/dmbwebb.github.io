@@ -320,9 +320,28 @@ function App() {
         </ul>
       </section>
 
-      {/* Code & Other Writing */}
+      {/* Other Writing */}
+      <section className="section" id="writing">
+        <h2 className="section__title">Other writing</h2>
+        <ul className="projects-list">
+          <li className="project-item">
+            <a href="https://forum.effectivealtruism.org/posts/z2DkdXgPitqf98AvY/formalising-the-washing-out-hypothesis" target="_blank" rel="noopener noreferrer" className="project-item__name">
+              Longtermism
+            </a>
+            <span className="project-item__desc"> &mdash; a framework outlining the tradeoff faced when trying to affect the long-run future</span>
+          </li>
+          <li className="project-item">
+            <a href="https://open.substack.com/pub/duncanwebb/p/how-the-world-became-more-accepting?r=bc4om&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer" className="project-item__name">
+              History of gay rights
+            </a>
+            <span className="project-item__desc"> &mdash; a blog post outlining how the world became more accepting of homosexuality</span>
+          </li>
+        </ul>
+      </section>
+
+      {/* Code */}
       <section className="section" id="projects">
-        <h2 className="section__title">Code &amp; other writing</h2>
+        <h2 className="section__title">Code</h2>
         <ul className="projects-list">
           <li className="project-item">
             <a href="https://github.com/dmbwebb/presto" target="_blank" rel="noopener noreferrer" className="project-item__name">
@@ -343,26 +362,24 @@ function App() {
             <span className="project-item__desc"> &mdash; a Claude Code skill and CLI toolkit for editing SurveyCTO questionnaires</span>
           </li>
           <li className="project-item">
+            <span className="project-item__label">R packages:</span>{' '}
             <a href="https://github.com/dmbwebb/dups" target="_blank" rel="noopener noreferrer" className="project-item__name">
               dups
             </a>
-            <span className="project-item__desc"> &mdash; an R package for dealing with duplicates</span>
-          </li>
-          <li className="project-item">
+            <span className="project-item__desc"> (dealing with duplicates), </span>
             <a href="https://github.com/dmbwebb/trackr" target="_blank" rel="noopener noreferrer" className="project-item__name">
               trackr
             </a>
-            <span className="project-item__desc"> &mdash; an R package that helps you easily track the results of dplyr functions</span>
-          </li>
-          <li className="project-item">
+            <span className="project-item__desc"> (tracking the results of dplyr functions) and </span>
             <a href="https://github.com/dmbwebb/qval" target="_blank" rel="noopener noreferrer" className="project-item__name">
               qval
             </a>
             <span className="project-item__desc">
-              {' '}&mdash; an R package that helps with multiple hypothesis testing by calculating FDR-adjusted p-values in the style of{' '}
+              {' '}(FDR-adjusted p-values for multiple hypothesis testing, in the style of{' '}
               <a href="https://www.tandfonline.com/doi/abs/10.1198/016214508000000841" target="_blank" rel="noopener noreferrer" className="project-item__ref">
-                Anderson (2008)
+                Anderson 2008
               </a>
+              )
             </span>
           </li>
           <li className="project-item">
@@ -370,18 +387,6 @@ function App() {
               ZenBot
             </a>
             <span className="project-item__desc"> &mdash; a simple web app that generates customised guided meditations of any length</span>
-          </li>
-          <li className="project-item">
-            <a href="https://forum.effectivealtruism.org/posts/z2DkdXgPitqf98AvY/formalising-the-washing-out-hypothesis" target="_blank" rel="noopener noreferrer" className="project-item__name">
-              Longtermism
-            </a>
-            <span className="project-item__desc"> &mdash; a framework outlining the tradeoff faced when trying to affect the long-run future</span>
-          </li>
-          <li className="project-item">
-            <a href="https://open.substack.com/pub/duncanwebb/p/how-the-world-became-more-accepting?r=bc4om&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true" target="_blank" rel="noopener noreferrer" className="project-item__name">
-              History of gay rights
-            </a>
-            <span className="project-item__desc"> &mdash; a blog post outlining how the world became more accepting of homosexuality</span>
           </li>
         </ul>
       </section>

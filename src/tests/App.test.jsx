@@ -32,9 +32,11 @@ describe('App renders all sections', () => {
     expect(screen.getByRole('heading', { name: /^teaching$/i })).toBeInTheDocument()
   })
 
-  it('renders Code & other writing section', () => {
+  it('renders Other writing section before Code section', () => {
     render(<App />)
-    expect(screen.getByRole('heading', { name: /code & other writing/i })).toBeInTheDocument()
+    const writing = screen.getByRole('heading', { name: /^other writing$/i })
+    const code = screen.getByRole('heading', { name: /^code$/i })
+    expect(writing.compareDocumentPosition(code) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   })
 })
 
@@ -242,7 +244,7 @@ describe('Teaching', () => {
   })
 })
 
-describe('Code & other writing', () => {
+describe('Code and other writing', () => {
   it('renders dups link', () => {
     render(<App />)
     const link = screen.getByRole('link', { name: /^dups$/i })
