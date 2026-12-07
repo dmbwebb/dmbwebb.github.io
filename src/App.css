@@ -277,7 +277,7 @@
 .paper__panel {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.3s ease;
+  transition: grid-template-rows 0.21s ease;
 }
 
 .paper__panel--open {
@@ -293,7 +293,7 @@
   margin: 0;
   padding: 0;
   opacity: 0;
-  transition: opacity 0.25s ease, padding 0.3s ease;
+  transition: opacity 0.175s ease, padding 0.21s ease;
 }
 
 .paper__panel--open > p,
