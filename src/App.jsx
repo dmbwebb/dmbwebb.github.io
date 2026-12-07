@@ -138,8 +138,8 @@ function App() {
               <a href="/papers/duncan_webb_cv_website.pdf" target="_blank">CV</a>
             </li>
             <li>
-              <svg className="contact-icon" viewBox="0 0 568 501" fill="currentColor"><path d="M123.121 33.664C188.241 82.553 258.281 181.681 284 234.873c25.719-53.192 95.759-152.32 160.879-201.209C491.866-1.612 568-28.906 568 57.946c0 17.346-10.426 161.319-16.709 186.112-19.582 77.195-101.788 98.012-175.183 85.047 130.071 20.347 165.471 92.812 98.818 165.277-128.067 138.886-179.271-37.222-188.637-67.929-1.088-3.4-1.774-5.003-2.289-5.003s-1.201 1.603-2.289 5.003c-9.366 30.707-60.57 206.815-188.637 67.929C26.421 421.917 61.821 349.452 191.892 329.105 118.497 342.07 36.291 321.253 16.709 244.058 10.426 219.265 0 75.292 0 57.946 0-28.906 76.134-1.612 123.121 33.664Z"/></svg>
-              <a href="https://bsky.app/profile/duncanwebb.bsky.social" target="_blank" rel="noopener noreferrer">@duncanwebb</a>
+              <svg className="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <a href="https://x.com/dunc_webb" target="_blank" rel="noopener noreferrer">@dunc_webb</a>
             </li>
             <li>
               <svg className="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>

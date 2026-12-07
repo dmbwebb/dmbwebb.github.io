@@ -85,10 +85,10 @@ describe('Contact links', () => {
     expect(cvLink).toBeTruthy()
   })
 
-  it('renders Bluesky link', () => {
+  it('renders X link', () => {
     render(<App />)
-    const link = screen.getByRole('link', { name: /@duncanwebb/i })
-    expect(link).toHaveAttribute('href', 'https://bsky.app/profile/duncanwebb.bsky.social')
+    const link = screen.getByRole('link', { name: /@dunc_webb/i })
+    expect(link).toHaveAttribute('href', 'https://x.com/dunc_webb')
   })
 
   it('renders office location', () => {
