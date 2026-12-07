@@ -83,22 +83,28 @@ function Paper({ title, href, venue, venueRegular = false, award, authors, abstr
         </div>
       )}
       {abstract && (
-        <div className={`paper__panel paper__abstract ${abstractOpen ? 'paper__panel--open' : ''}`}>
-          {abstractOpen && <p>{abstract}</p>}
+        <div
+          className={`paper__panel paper__abstract ${abstractOpen ? 'paper__panel--open' : ''}`}
+          aria-hidden={!abstractOpen}
+          inert={!abstractOpen}
+        >
+          <p>{abstract}</p>
         </div>
       )}
       {hasMoreContent && (
-        <div className={`paper__panel paper__more ${moreOpen ? 'paper__panel--open' : ''}`}>
-          {moreOpen && (
-            <div>
-              {hasResourceLinks && (
-                <div className="paper__more-links">
-                  <InlineLinks links={links} />
-                </div>
-              )}
-              {hasCoverageLinks && <CoverageLinks links={coverage} />}
-            </div>
-          )}
+        <div
+          className={`paper__panel paper__more ${moreOpen ? 'paper__panel--open' : ''}`}
+          aria-hidden={!moreOpen}
+          inert={!moreOpen}
+        >
+          <div>
+            {hasResourceLinks && (
+              <div className="paper__more-links">
+                <InlineLinks links={links} />
+              </div>
+            )}
+            {hasCoverageLinks && <CoverageLinks links={coverage} />}
+          </div>
         </div>
       )}
     </div>
