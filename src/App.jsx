@@ -278,7 +278,7 @@ function App() {
         <h3 className="section__subtitle">Selected Work in Progress</h3>
 
         <Paper
-          title="Automating Robustness: Using Agentic AI to Automate Robustness Checks"
+          title="Robustness at Scale: AI and the Credibility of Empirical Research"
           authors={<>with <a href="https://www.hhs.se/en/persons/j/johannesson-magnus/" target="_blank" rel="noopener noreferrer">Magnus Johannesson</a>, <a href="https://www.josephkopecky.com/" target="_blank" rel="noopener noreferrer">Joseph Kopecky</a>, and <a href="https://www.econ.pitt.edu/people/lester-lusher" target="_blank" rel="noopener noreferrer">Lester Lusher</a></>}
         />
 
